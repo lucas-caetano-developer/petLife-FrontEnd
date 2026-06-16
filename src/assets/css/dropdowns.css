@@ -1,0 +1,201 @@
+.dropdown,
+.dropdown-search,
+.dropdown-multi {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 4px;
+}
+
+.dropdown__header,
+.dropdown-search__input,
+.dropdown-multi__selection {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background-color: var(--white);
+  border: 1px solid var(--neutral-20);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: var(--neutral-100);
+  cursor: pointer;
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  outline: none;
+}
+
+.dropdown__selected--placeholder {
+  color: var(--neutral-20) !important;
+}
+
+.dropdown-search__input::placeholder,
+.dropdown-multi__input::placeholder {
+  color: var(--neutral-20);
+}
+
+.dropdown-search__input,
+.dropdown-multi__selection {
+  padding-right: 40px;
+}
+
+.dropdown-multi__selection {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 8px;
+  cursor: text;
+  scrollbar-width: none;
+}
+
+.dropdown-multi__selection::-webkit-scrollbar {
+  display: none;
+}
+
+.dropdown__icon,
+.dropdown-search__icon,
+.dropdown-multi__icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.dropdown-search__icon,
+.dropdown-multi__icon-wrapper {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+}
+
+.dropdown__icon img,
+.dropdown-search__icon img,
+.dropdown-multi__icon-wrapper img,
+.arrow-icon {
+  width: 18px !important;
+  height: 9px !important;
+  flex-shrink: 0;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.dropdown__list,
+.dropdown-search__list,
+.dropdown-multi__list {
+  position: absolute;
+  top: 46px;
+  left: 0;
+  display: none;
+  width: 100%;
+  max-height: 160px;
+  background-color: var(--white);
+  border: 1px solid var(--neutral-20);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.dropdown--open .dropdown__list,
+.dropdown-search--open .dropdown-search__list,
+.dropdown-multi--open .dropdown-multi__list {
+  display: block;
+}
+
+.dropdown--open #simpleArrow,
+.dropdown-multi--open #multiArrow {
+  transform: rotate(180deg);
+}
+
+.dropdown__option,
+.dropdown-search__option,
+.dropdown-multi__option {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  color: var(--neutral-80);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown__option:hover,
+.dropdown-search__option:hover,
+.dropdown-multi__option:hover {
+  background-color: var(--white-gray);
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  background-color: var(--white-gray);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.dropdown-multi__input {
+  min-width: 60px;
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  color: var(--neutral-100);
+  font-size: 14px;
+  outline: none;
+}
+
+.dropdown-multi__option .checkmark {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  border: 1px solid var(--neutral-20);
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.dropdown-multi__option.is-selected .checkmark {
+  background-color: var(--primary-100);
+  border-color: var(--primary-100);
+}
+
+.dropdown__list::-webkit-scrollbar,
+.dropdown-search__list::-webkit-scrollbar,
+.dropdown-multi__list::-webkit-scrollbar {
+  width: 12px;
+}
+
+.dropdown__list::-webkit-scrollbar-track,
+.dropdown-search__list::-webkit-scrollbar-track,
+.dropdown-multi__list::-webkit-scrollbar-track {
+  margin: 4px 0;
+  background: var(--secondary-20);
+  border-radius: 4px;
+}
+
+.dropdown__list::-webkit-scrollbar-thumb,
+.dropdown-search__list::-webkit-scrollbar-thumb,
+.dropdown-multi__list::-webkit-scrollbar-thumb {
+  background: var(--secondary-100);
+  border-radius: 4px;
+}
+
+.dropdown--error .dropdown__header,
+.dropdown--error .dropdown-search__input,
+.dropdown--error .dropdown-multi__selection {
+  border-color: var(--danger) !important;
+}
+
+/* Garante que o CSS reconheça e gire a classe genérica '.arrow-icon' */
+.dropdown--open .dropdown__header .arrow-icon,
+.dropdown-multi--open .dropdown-multi__header .arrow-icon {
+  transform: rotate(180deg);
+}

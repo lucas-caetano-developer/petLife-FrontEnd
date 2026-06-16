@@ -1,0 +1,16 @@
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.icon--lg {
+  width: 24px;
+  height: 24px;
+}
+
+.icon--sm {
+  width: 22px;
+  height: 22px;
+}

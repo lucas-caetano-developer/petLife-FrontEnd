@@ -1,0 +1,124 @@
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+  font-family: var(--font-family-base);
+  outline: none;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn--lg {
+  height: 44px;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: var(--font-medium);
+  line-height: 1;
+}
+
+.btn--sm {
+  height: 32px;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: var(--font-medium);
+  line-height: 1;
+}
+
+.btn--primary {
+  background-color: var(--primary-100);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background-color: var(--primary-80);
+}
+
+.btn--secondary {
+  background-color: var(--secondary-100);
+  color: var(--white);
+}
+
+.btn--secondary:hover {
+  background-color: var(--secondary-80);
+}
+
+.btn--white-primary,
+.btn--white-secondary {
+  background-color: var(--white);
+}
+
+.btn--white-primary {
+  color: var(--primary-100);
+}
+
+.btn--white-secondary {
+  color: var(--secondary-100);
+}
+
+.btn--white-primary:hover,
+.btn--white-secondary:hover {
+  background-color: var(--white-gray);
+}
+
+.btn--danger {
+  background-color: var(--danger);
+  color: var(--white);
+}
+
+.btn--danger:hover {
+  filter: brightness(0.9);
+}
+
+.btn--danger-soft {
+  background-color: var(--white);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.btn--danger-soft:hover {
+  background-color: var(--danger-soft);
+}
+
+.btn--warning {
+  background-color: var(--warning);
+  color: var(--white);
+}
+
+.btn--warning:hover {
+  filter: brightness(0.9);
+}
+
+.btn--warning-soft {
+  background-color: var(--white);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.btn--warning-soft:hover {
+  background-color: var(--warning-soft);
+}
+
+.btn--success {
+  background-color: var(--success);
+  color: var(--white);
+}
+
+.btn--success:hover {
+  filter: brightness(0.9);
+}
+
+.btn--success-soft {
+  background-color: var(--white);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.btn--success-soft:hover {
+  background-color: var(--success-soft);
+}

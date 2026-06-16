@@ -1,0 +1,66 @@
+.radio-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  line-height: 1;
+  user-select: none;
+}
+
+.radio-input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.radio-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  min-height: 24px;
+  background-color: var(--white);
+  border: 1px solid var(--primary-100);
+  border-radius: 50%;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.radio-input:checked ~ .radio-mark {
+  background-color: var(--primary-100);
+  border-color: var(--primary-100);
+}
+
+.radio-mark::after {
+  display: none;
+  width: 10px;
+  height: 10px;
+  background-color: var(--white);
+  border-radius: 50%;
+  content: "";
+  transition: transform 0.2s ease-in-out;
+}
+
+.radio-input:checked ~ .radio-mark::after {
+  display: block;
+}
+
+.radio-container:hover .radio-mark {
+  border-color: var(--primary-80);
+}
+
+.radio-input:disabled ~ .radio-mark {
+  background-color: var(--neutral-20);
+  border-color: var(--neutral-40);
+  cursor: not-allowed;
+}
+
+.radio-input:disabled ~ span {
+  color: var(--neutral-40);
+  cursor: not-allowed;
+}

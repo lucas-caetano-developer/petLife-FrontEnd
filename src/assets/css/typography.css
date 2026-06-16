@@ -1,0 +1,135 @@
+.fw-regular {
+  font-weight: var(--font-regular);
+}
+
+.fw-medium {
+  font-weight: var(--font-medium);
+}
+
+.fw-semibold {
+  font-weight: var(--font-semibold);
+}
+
+.fw-bold {
+  font-weight: var(--font-bold);
+}
+
+.size-24 {
+  font-size: 24px;
+  line-height: 34px;
+}
+
+.size-22 {
+  font-size: 22px;
+  line-height: 32px;
+}
+
+.size-20 {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.size-18 {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.size-16 {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.size-14 {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.size-12 {
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.size-8 {
+  font-size: 8px;
+  line-height: 18px;
+}
+
+.primary-100 {
+  color: var(--primary-100);
+}
+
+.primary-80 {
+  color: var(--primary-80);
+}
+
+.primary-60 {
+  color: var(--primary-60);
+}
+
+.primary-40 {
+  color: var(--primary-40);
+}
+
+.primary-20 {
+  color: var(--primary-20);
+}
+
+.secondary-100 {
+  color: var(--secondary-100);
+}
+
+.secondary-80 {
+  color: var(--secondary-80);
+}
+
+.secondary-60 {
+  color: var(--secondary-60);
+}
+
+.secondary-40 {
+  color: var(--secondary-40);
+}
+
+.secondary-20 {
+  color: var(--secondary-20);
+}
+
+.neutral-100 {
+  color: var(--neutral-100);
+}
+
+.neutral-80 {
+  color: var(--neutral-80);
+}
+
+.neutral-60 {
+  color: var(--neutral-60);
+}
+
+.neutral-40 {
+  color: var(--neutral-40);
+}
+
+.neutral-20 {
+  color: var(--neutral-20);
+}
+
+.success {
+  color: var(--success);
+}
+
+.danger {
+  color: var(--danger);
+}
+
+.warning {
+  color: var(--warning);
+}
+
+.white {
+  color: var(--white);
+}
+
+.white-gray {
+  color: var(--white-gray);
+}

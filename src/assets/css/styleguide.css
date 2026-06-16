@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-family-base: "Poppins", sans-serif;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --primary-100: #0d4179;
+  --primary-80: #3d6794;
+  --primary-60: #6e8caf;
+  --primary-40: #9fb3ca;
+  --primary-20: #cfd9e4;
+
+  --secondary-100: #4a90e2;
+  --secondary-80: #6ea6e8;
+  --secondary-60: #92bcee;
+  --secondary-40: #b7d3f3;
+  --secondary-20: #dbe9f9;
+
+  --neutral-100: #202020;
+  --neutral-80: #616161;
+  --neutral-60: #888888;
+  --neutral-40: #b9b9b9;
+  --neutral-20: #cdcdcd;
+  --white-gray: #f8f8f8;
+  --white: #fcfcfc;
+
+  --success: #3e983e;
+  --success-soft: #d3f2d3;
+  --danger: #e14232;
+  --danger-soft: #ffddda;
+  --warning: #e4c831;
+  --warning-soft: #f9f4d5;
+
+  --red-modal-error: #de3737;
+  --red-modal-error-soft: #ffe0e3;
+  --hoover-campo: #e6f2ff;
+  --background-green: #c6efcb;
+  --background-red: #ffd4d0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--white);
+  color: var(--neutral-100);
+  font-family: var(--font-family-base);
+  font-weight: var(--font-regular);
+  margin: 0;
+}
+
+input,
+button,
+textarea,
+select {
+  font-family: var(--font-family-base);
+}
